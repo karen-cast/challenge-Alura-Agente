@@ -10,6 +10,10 @@ Este proyecto es una solución desarrollada como parte del **Challenge Alura Age
 - GitHub (Control de versiones)
 - Streamlit para el despliegue.
 
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini%20AI-8E75B2?style=for-the-badge&logo=google&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ---
 
 ## 🚀 Demostración y Despliegue en Vivo
@@ -19,16 +23,8 @@ Puedes probar la aplicación interactiva directamente en la nube:
 🌐 **Aplicación Deployada:** [challenge-alura-agente-educatech.streamlit.app](https://challenge-alura-agente-educatech.streamlit.app/)
 
 ### 📱 Vista previa de la aplicación:
-![Vista Previa de la Aplicación](app_screenshot.png)
-
----
-
-## 🛠️ Tecnologías Utilizadas
-
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=Streamlit&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini%20AI-8E75B2?style=for-the-badge&logo=google&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Vista Previa de la Aplicación](Imagen/app_screenshot.png)
+![Vista Chat de la Aplicación](Imagen/app_screenshot_2.png)
 
 ---
 
